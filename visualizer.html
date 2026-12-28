@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2D Room Visualizer | Achyuta UPVC Windows & Doors</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">Achyuta</span>
+        <span class="brand-sub">UPVC Windows & Doors</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="windows.html">Windows</a>
+        <a href="doors.html">Doors</a>
+        <a href="visualizer.html" class="active">Visualizer</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="quote.html" class="btn btn-primary btn-sm">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <p class="eyebrow">Create for Your Home</p>
+        <h1>2D Room & Window Visualizer</h1>
+        <p>Test wall colors, Prominance uPVC profile finishes, glass types, and hardware before visiting our Kadapa showroom.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container visualizer-layout">
+        <div id="roomStage" class="room-stage" style="background-color: #f1f5f9;">
+          <div id="windowFrame" class="window-frame">
+            <div class="window-pane">
+              <div class="window-handle"></div>
+            </div>
+            <div class="window-pane">
+              <div class="window-handle"></div>
+            </div>
+          </div>
+          <div id="stageCaption" class="stage-caption">
+            Wall: Soft Ivory • Frame: Classic White • Glass: Clear • Hardware: Silver
+          </div>
+        </div>
+
+        <div class="control-panel">
+          <div class="control-group">
+            <h3>1. Wall Color</h3>
+            <div class="swatch-row" data-group="wall">
+              <button class="swatch-btn active" data-value="#f1f5f9" data-label="Soft Ivory">
+                <span class="swatch-dot" style="background:#f1f5f9;"></span> Soft Ivory
+              </button>
+              <button class="swatch-btn" data-value="#fef3c7" data-label="Warm Cream">
+                <span class="swatch-dot" style="background:#fef3c7;"></span> Warm Cream
+              </button>
+              <button class="swatch-btn" data-value="#e2e8f0" data-label="Cool Mist">
+                <span class="swatch-dot" style="background:#e2e8f0;"></span> Cool Mist
+              </button>
+              <button class="swatch-btn" data-value="#cbd5e1" data-label="Slate Grey">
+                <span class="swatch-dot" style="background:#cbd5e1;"></span> Slate Grey
+              </button>
+              <button class="swatch-btn" data-value="#d6d3d1" data-label="Sandstone">
+                <span class="swatch-dot" style="background:#d6d3d1;"></span> Sandstone
+              </button>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <h3>2. uPVC Profile Finish</h3>
+            <div class="swatch-row" data-group="frame">
+              <button class="swatch-btn active" data-value="#ffffff" data-label="Classic White">
+                <span class="swatch-dot" style="background:#ffffff;"></span> Classic White
+              </button>
+              <button class="swatch-btn" data-value="#b45309" data-label="Golden Oak">
+                <span class="swatch-dot" style="background:#b45309;"></span> Golden Oak
+              </button>
+              <button class="swatch-btn" data-value="#5c3a21" data-label="Walnut">
+                <span class="swatch-dot" style="background:#5c3a21;"></span> Walnut
+              </button>
+              <button class="swatch-btn" data-value="#334155" data-label="Anthracite Grey">
+                <span class="swatch-dot" style="background:#334155;"></span> Anthracite Grey
+              </button>
+              <button class="swatch-btn" data-value="#1e293b" data-label="Jet Black">
+                <span class="swatch-dot" style="background:#1e293b;"></span> Jet Black
+              </button>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <h3>3. Glass Variant</h3>
+            <div class="swatch-row" data-group="glass">
+              <button class="swatch-btn active" data-value="linear-gradient(135deg, #e0f2fe 0%, #bae6fd 100%)" data-label="Clear">
+                Clear
+              </button>
+              <button class="swatch-btn" data-value="linear-gradient(135deg, #475569 0%, #1e293b 100%)" data-label="Tinted Grey">
+                Tinted Grey
+              </button>
+              <button class="swatch-btn" data-value="linear-gradient(135deg, #cbd5e1 0%, #f8fafc 100%)" data-label="Frosted">
+                Frosted
+              </button>
+              <button class="swatch-btn" data-value="linear-gradient(135deg, #7dd3fc 0%, #0284c7 100%)" data-label="Reflective Blue">
+                Reflective Blue
+              </button>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <h3>4. Handle Hardware</h3>
+            <div class="swatch-row" data-group="handle">
+              <button class="swatch-btn active" data-value="#94a3b8" data-label="Silver">
+                <span class="swatch-dot" style="background:#94a3b8;"></span> Silver
+              </button>
+              <button class="swatch-btn" data-value="#0f172a" data-label="Matte Black">
+                <span class="swatch-dot" style="background:#0f172a;"></span> Matte Black
+              </button>
+              <button class="swatch-btn" data-value="#d97706" data-label="Brushed Gold">
+                <span class="swatch-dot" style="background:#d97706;"></span> Brushed Gold
+              </button>
+              <button class="swatch-btn" data-value="#ffffff" data-label="White">
+                <span class="swatch-dot" style="background:#ffffff;"></span> White
+              </button>
+            </div>
+          </div>
+
+          <a id="quoteWithConfig" href="quote.html" class="btn btn-primary btn-full">Request Quote for This Style</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p><strong>Achyuta UPVC Windows and Doors</strong></p>
+        <p>Beside ZP Office, Near Sandhya Theatre, Nagarajupeta, Kadapa, Andhra Pradesh</p>
+      </div>
+      <div>
+        <p>Call / WhatsApp: <a href="tel:+919642625857">+91 96426 25857</a></p>
+        <p>© 2026 Achyuta UPVC Windows and Doors</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="visualizer.js"></script>
+</body>
+</html>
