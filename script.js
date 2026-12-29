@@ -1,7 +1,17 @@
 document.addEventListener("DOMContentLoaded", () => {
+  const menuToggle = document.getElementById("menuToggle");
+  const navLinks = document.getElementById("navLinks");
   const quoteForm = document.getElementById("quoteForm");
   const notesField = document.getElementById("notes");
   const formMessage = document.getElementById("formMessage");
+
+  if (menuToggle && navLinks) {
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.textContent = isOpen ? "✕" : "☰";
+    });
+  }
 
   const params = new URLSearchParams(window.location.search);
   const visualizerConfig = params.get("config");
@@ -28,7 +38,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       const whatsappNumber = "919642625857";
       const messageLines = [
-        "Hello Achyuta UPVC Team, I would like a quote:",
+        "Hello Achyuta uPVC Team, I would like a quote:",
         `Name: ${name}`,
         `Phone: ${phone}`,
         `Location: ${location}`,
